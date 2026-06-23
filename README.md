@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I am a Ph.D. Student in Cybercrime characterization and Threat Intelligence at the IMDEA Software Institute. I am part of the security group lead by Prof. Juan Caballero. I received my M.Sc in cybersecurity from the Universidad de Alcalá (UAH).
+I am a Ph.D. Student in Threat Intelligence at the IMDEA Software Institute. I am part of the security group lead by Prof. Juan Caballero. I received my M.Sc in cybersecurity from the Universidad de Alcalá (UAH).
 
 <div align="center">
   <img src="https://github-vistors-counter.onrender.com/github?username=https://github.com/KevinLiebergen" alt="Profile Views">
